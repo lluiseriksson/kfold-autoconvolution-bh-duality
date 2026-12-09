@@ -1,0 +1,37 @@
+import AutoconvolutionBh
+
+#print axioms AutoconvolutionBh.VariationalDuality.master_duality_power_scaling
+#print axioms AutoconvolutionBh.VariationalDuality.lagrange_stability_2d
+#print axioms AutoconvolutionBh.VariationalDuality.hilbert_stability_deficit
+#print axioms AutoconvolutionBh.VariationalDuality.unit_interval_variance_le_quarter
+#print axioms AutoconvolutionBh.BernsteinBSplines.bern_pou_all
+#print axioms AutoconvolutionBh.BernsteinBSplines.bern_convex_hull_all
+#print axioms AutoconvolutionBh.BernsteinBSplines.deCasteljau_left_deg2
+#print axioms AutoconvolutionBh.BernsteinBSplines.gram_deg1_nonneg
+#print axioms AutoconvolutionBh.BernsteinBSplines.gram_deg2_nonneg
+#print axioms AutoconvolutionBh.BernsteinBSplines.bspline_pou_deg5
+#print axioms AutoconvolutionBh.FiniteNBhCounting.bh_difference_uniqueness
+#print axioms AutoconvolutionBh.FiniteNBhCounting.tentSum_eq_sq
+#print axioms AutoconvolutionBh.FiniteNBhCounting.b2k_finite_n_implication
+#print axioms AutoconvolutionBh.FiniteNBhCounting.b_even_constants
+#print axioms AutoconvolutionBh.FiniteNBhCounting.b_odd_constants
+#print axioms AutoconvolutionBh.ExactCertificates.packNat_convSpec
+#print axioms AutoconvolutionBh.ExactCertificates.unpackNat_packNat
+#print axioms AutoconvolutionBh.ExactCertificates.cert_k2_valid
+#print axioms AutoconvolutionBh.ExactCertificates.cert_k3_valid
+#print axioms AutoconvolutionBh.ExactCertificates.cert_k4_valid
+#print axioms AutoconvolutionBh.ExactCertificates.cert_k5_valid
+#print axioms AutoconvolutionBh.ExactCertificates.cert_k6_valid
+#print axioms AutoconvolutionBh.ExactCertificates.cert_k2_beats_green_4_7
+#print axioms AutoconvolutionBh.ExactCertificates.c4_lt_7
+#print axioms AutoconvolutionBh.ExactCertificates.c3_lt_35_10
+#print axioms AutoconvolutionBh.ExactCertificates.c6_le_8558_100
+#print axioms AutoconvolutionBh.ExactCertificates.c5_le_2853_100
+#print axioms AutoconvolutionBh.ExactCertificates.c8_le_168225_100
+#print axioms AutoconvolutionBh.ExactCertificates.c7_le_42057_100
+#print axioms AutoconvolutionBh.ExactCertificates.c10_le_49003
+#print axioms AutoconvolutionBh.ExactCertificates.c9_le_9801
+#print axioms AutoconvolutionBh.ExactCertificates.c12_le_1974557
+#print axioms AutoconvolutionBh.ExactCertificates.c11_le_329093
+#print axioms AutoconvolutionBh.VariationalDuality.complex_parallelogram
+#print axioms AutoconvolutionBh.VariationalDuality.bernoulli_clarkson_binomial

@@ -1,0 +1,87 @@
+{
+  "ast_audit": {
+    "float_literals": 0,
+    "float_calls": 0,
+    "ast_div_nodes": 0
+  },
+  "certificates_sha256": "e20a5ef654fe6b413cc727cf10ebfe901170b009a251cdc63a4ca254fadd91cd",
+  "total_exact_assertions": 668,
+  "all_passed": true,
+  "results": {
+    "k2": {
+      "k": 2,
+      "M": 256,
+      "h_blocks": 20,
+      "g_blocks": 58,
+      "leaves_checked": 256,
+      "max_subdiv_depth": 0,
+      "exact_assertions": 284,
+      "I_cert_exact": "5717/10000",
+      "I_lb_floor_1e7": "0.5717057",
+      "I_ub_floor_1e7": "0.5752938",
+      "c_2k_ceil_1e5": "6.99668",
+      "c_odd_ceil_1e5": "3.49834",
+      "passed": true
+    },
+    "k3": {
+      "k": 3,
+      "M": 128,
+      "h_blocks": 10,
+      "g_blocks": 33,
+      "leaves_checked": 148,
+      "max_subdiv_depth": 2,
+      "exact_assertions": 166,
+      "I_cert_exact": "21033/50000",
+      "I_lb_floor_1e7": "0.4206613",
+      "I_ub_floor_1e7": "0.4296120",
+      "c_2k_ceil_1e5": "85.57981",
+      "c_odd_ceil_1e5": "28.52661",
+      "passed": true
+    },
+    "k4": {
+      "k": 4,
+      "M": 64,
+      "h_blocks": 8,
+      "g_blocks": 32,
+      "leaves_checked": 68,
+      "max_subdiv_depth": 2,
+      "exact_assertions": 84,
+      "I_cert_exact": "214/625",
+      "I_lb_floor_1e7": "0.3424053",
+      "I_ub_floor_1e7": "0.3545977",
+      "c_2k_ceil_1e5": "1682.24300",
+      "c_odd_ceil_1e5": "420.56075",
+      "passed": true
+    },
+    "k5": {
+      "k": 5,
+      "M": 48,
+      "h_blocks": 7,
+      "g_blocks": 35,
+      "leaves_checked": 56,
+      "max_subdiv_depth": 2,
+      "exact_assertions": 71,
+      "I_cert_exact": "14693/50000",
+      "I_lb_floor_1e7": "0.2938658",
+      "I_ub_floor_1e7": "0.3075142",
+      "c_2k_ceil_1e5": "49002.92657",
+      "c_odd_ceil_1e5": "9800.58532",
+      "passed": true
+    },
+    "k6": {
+      "k": 6,
+      "M": 48,
+      "h_blocks": 7,
+      "g_blocks": 42,
+      "leaves_checked": 48,
+      "max_subdiv_depth": 0,
+      "exact_assertions": 63,
+      "I_cert_exact": "13127/50000",
+      "I_lb_floor_1e7": "0.2625450",
+      "I_ub_floor_1e7": "0.2740724",
+      "c_2k_ceil_1e5": "1974556.25810",
+      "c_odd_ceil_1e5": "329092.70969",
+      "passed": true
+    }
+  }
+}
